@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>۱۷ مارکت | خرید آنلاین</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">۱۷</span><div><strong>۱۷ مارکت</strong><small>خرید آسان، ارسال رایگان</small></div></div>
+  <a class="insta" href="https://instagram.com/seventeen_maarket" target="_blank" rel="noopener">اینستاگرام</a>
+</header>
+<section class="hero"><div><p class="eyebrow">۱۷ MARKET</p><h1>خرید روزانه،<br>ساده و سریع</h1><p>محصولات موردنیازتان را انتخاب کنید؛ پرداخت در محل، ارسال رایگان.</p></div><div class="hero-badge">ارسال رایگان<br><b>در محدوده فروشگاه</b></div></section>
+<main>
+  <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجوی محصول..."><div id="categories" class="categories"></div></div>
+  <p id="status" class="status">در حال دریافت محصولات...</p>
+  <section id="products" class="products"></section>
+</main>
+<button id="cartToggle" class="cart-toggle">سبد خرید <span id="cartCount">۰</span></button>
+<aside id="cartPanel" class="cart-panel">
+  <div class="cart-head"><h2>سبد خرید</h2><button id="closeCart" aria-label="بستن">×</button></div>
+  <div id="cartItems"></div><div class="cart-total">جمع کل: <strong id="cartTotal">۰ تومان</strong></div>
+  <form id="orderForm">
+    <input name="customer_name" placeholder="نام و نام خانوادگی" required>
+    <input name="phone" inputmode="tel" placeholder="شماره تماس" required>
+    <textarea name="address" placeholder="آدرس کامل تحویل" required></textarea>
+    <textarea name="note" placeholder="توضیحات سفارش (اختیاری)"></textarea>
+    <button type="submit" class="primary">ثبت سفارش و پرداخت در محل</button>
+  </form>
+  <p class="hint">پس از ثبت سفارش، برای هماهنگی می‌توانید در اینستاگرام پیام بدهید.</p>
+  <a href="https://instagram.com/seventeen_maarket" target="_blank" rel="noopener">پیام به ۱۷ مارکت در اینستاگرام</a>
+</aside>
+<footer>۱۷ مارکت · مشهد، هاشمیه ۴۰ · ارسال رایگان در محدوده فروشگاه</footer>
+</body></html>
